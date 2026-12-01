@@ -77,8 +77,8 @@
       "fans": {
         "chamber": "",
         "exhaust": "",
-        "hotend": "heater_fan hotend_fan",
-        "part": "fan"
+        "hotend": "",
+        "part": ""
       },
       "filament": {
         "legacy_tool_import_done": true
