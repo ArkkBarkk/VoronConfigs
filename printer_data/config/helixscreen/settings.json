@@ -83,6 +83,7 @@
         "part": "fan"
       },
       "filament": {
+        "auto_open_editor": true,
         "legacy_tool_import_done": true
       },
       "filament_sensors": {
