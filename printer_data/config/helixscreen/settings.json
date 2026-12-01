@@ -316,11 +316,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": -1,
                   "colspan": 2,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "fan_stack",
-                  "row": 0,
+                  "row": -1,
                   "rowspan": 2
                 },
                 {
