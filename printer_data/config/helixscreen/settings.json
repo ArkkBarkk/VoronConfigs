@@ -400,6 +400,7 @@
                   "colspan": 2,
                   "config": {
                     "color": 4149685,
+                    "icon": "fire",
                     "macro": "CHAMBER"
                   },
                   "enabled": true,
