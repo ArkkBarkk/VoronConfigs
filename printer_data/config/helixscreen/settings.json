@@ -326,7 +326,7 @@
                 },
                 {
                   "col": 8,
-                  "colspan": 2,
+                  "colspan": 4,
                   "enabled": true,
                   "id": "notifications",
                   "row": 0,
