@@ -398,6 +398,10 @@
                 {
                   "col": 10,
                   "colspan": 2,
+                  "config": {
+                    "color": 4149685,
+                    "macro": ""
+                  },
                   "enabled": true,
                   "id": "favorite_macro:1",
                   "row": 0,
