@@ -352,7 +352,7 @@
                 },
                 {
                   "col": 4,
-                  "colspan": 4,
+                  "colspan": 8,
                   "enabled": true,
                   "id": "ams",
                   "row": 2,
