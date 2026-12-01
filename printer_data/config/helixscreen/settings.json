@@ -431,12 +431,12 @@
                   "rowspan": 2
                 },
                 {
-                  "col": -1,
-                  "colspan": 8,
-                  "enabled": false,
+                  "col": 8,
+                  "colspan": 4,
+                  "enabled": true,
                   "id": "tips",
-                  "row": -1,
-                  "rowspan": 4
+                  "row": 0,
+                  "rowspan": 2
                 },
                 {
                   "col": 4,
