@@ -447,7 +447,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": 0,
                   "colspan": 2,
                   "config": {
                     "color": 16771899,
@@ -457,11 +457,11 @@
                   },
                   "enabled": true,
                   "id": "favorite_macro:1",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
-                  "col": 10,
+                  "col": 2,
                   "colspan": 2,
                   "config": {
                     "color": 8069026,
@@ -471,7 +471,7 @@
                   },
                   "enabled": true,
                   "id": "favorite_macro:2",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 }
               ]
