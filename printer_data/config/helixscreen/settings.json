@@ -1,6 +1,13 @@
 {
   "active_printer_id": "default",
   "brightness": 80,
+  "calibration": {
+    "pid_history": {
+      "extruder": {
+        "oscillation_duration": 41.349998474121094
+      }
+    }
+  },
   "completion_alert": 2,
   "config_version": 35,
   "dark_mode": true,
@@ -513,6 +520,13 @@
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
+  },
+  "thermal": {
+    "rates": {
+      "extruder": {
+        "heat_rate": 0.19269023835659027
+      }
+    }
   },
   "tour": {
     "completed": true,
