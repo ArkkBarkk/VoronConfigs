@@ -325,11 +325,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": -1,
+                  "col": 8,
                   "colspan": 2,
-                  "enabled": false,
+                  "enabled": true,
                   "id": "notifications",
-                  "row": -1,
+                  "row": 0,
                   "rowspan": 2
                 },
                 {
