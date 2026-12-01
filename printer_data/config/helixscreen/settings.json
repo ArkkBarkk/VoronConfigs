@@ -462,6 +462,9 @@
                 {
                   "col": 10,
                   "colspan": 2,
+                  "config": {
+                    "macro": "TURN_OFF_HEATERS"
+                  },
                   "enabled": true,
                   "id": "favorite_macro:2",
                   "row": 0,
