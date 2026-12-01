@@ -399,9 +399,10 @@
                   "col": 10,
                   "colspan": 2,
                   "config": {
-                    "color": 4149685,
+                    "color": 16771899,
                     "icon": "fire",
-                    "macro": "CHAMBER"
+                    "macro": "CHAMBER",
+                    "require_confirmation": false
                   },
                   "enabled": true,
                   "id": "favorite_macro:1",
