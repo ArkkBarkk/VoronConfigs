@@ -348,8 +348,8 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 8,
-                  "colspan": 4,
+                  "col": 6,
+                  "colspan": 6,
                   "enabled": true,
                   "id": "temp_graph",
                   "row": 4,
