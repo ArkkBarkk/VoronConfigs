@@ -47,6 +47,9 @@
   },
   "printers": {
     "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"Monolith Parts - ABS - 4h1m.gcode\",\"job_id\":\"0002FD\",\"object_height\":28.6,\"start_time\":1796008489.2623994}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -73,15 +76,62 @@
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
       },
+      "filament": {
+        "legacy_tool_import_done": true
+      },
       "hardware": {
         "expected": [],
-        "last_snapshot": {},
+        "last_snapshot": {
+          "fans": [
+            "fan_generic BedFans",
+            "fan",
+            "heater_fan hotend_fan",
+            "temperature_fan raspberry_pi",
+            "heater_fan skirt"
+          ],
+          "filament_sensors": [
+            "filament_switch_sensor filament_sensor",
+            "filament_switch_sensor lane1_prep",
+            "filament_switch_sensor lane1_load",
+            "filament_switch_sensor lane2_prep",
+            "filament_switch_sensor lane2_load",
+            "filament_switch_sensor lane3_prep",
+            "filament_switch_sensor lane3_load",
+            "filament_switch_sensor lane4_prep",
+            "filament_switch_sensor lane4_load",
+            "filament_switch_sensor Turtle_1_Hub",
+            "filament_switch_sensor Turtle_1_expanded",
+            "filament_switch_sensor Turtle_1_compressed",
+            "filament_switch_sensor virtual_bypass",
+            "filament_switch_sensor quiet_mode"
+          ],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [
+            "neopixel sb_leds",
+            "output_pin act_led",
+            "neopixel disco_stick"
+          ],
+          "sensors": [
+            "temperature_sensor NH36",
+            "tmc5160 stepper_x",
+            "tmc5160 stepper_y",
+            "temperature_sensor beacon_coil",
+            "temperature_fan raspberry_pi",
+            "temperature_sensor Chamber_Gantry",
+            "temperature_sensor Turtle_1"
+          ],
+          "timestamp": "2026-12-01T00:38:57Z"
+        },
         "optional": []
       },
       "heaters": {
         "bed": "heater_bed",
         "hotend": "extruder"
       },
+      "hostname": "voron",
       "leds": {
         "selected": [],
         "strip": ""
@@ -107,7 +157,7 @@
         "total_h": 0.0
       },
       "moonraker_api_key": false,
-      "moonraker_host": "",
+      "moonraker_host": "127.0.0.1",
       "moonraker_port": 7125,
       "motion": {
         "bed_map_clearance": 5,
@@ -122,10 +172,12 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "printer_name": "Rathalos",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
-      }
+      },
+      "type": "Voron 2.4"
     },
     "show_printer_switcher": false
   },
