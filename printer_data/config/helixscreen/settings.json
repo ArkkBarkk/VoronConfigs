@@ -18,7 +18,8 @@
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
-    "sleep_sec": 3600
+    "sleep_sec": 3600,
+    "sleep_while_printing": false
   },
   "gcode_viewer": {
     "tube_sides": 4
