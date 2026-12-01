@@ -235,7 +235,9 @@
           "timestamp": "2026-12-01T00:39:43Z"
         },
         "optional": [
-          "fan_generic BedFans"
+          "fan_generic BedFans",
+          "temperature_fan raspberry_pi",
+          "heater_fan skirt"
         ]
       },
       "heaters": {
