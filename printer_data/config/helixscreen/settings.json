@@ -385,7 +385,7 @@
                       },
                       {
                         "color": 6193580,
-                        "enabled": true,
+                        "enabled": false,
                         "name": "temperature_sensor beacon_coil"
                       },
                       {
