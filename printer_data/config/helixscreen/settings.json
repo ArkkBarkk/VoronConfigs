@@ -350,6 +350,56 @@
                 {
                   "col": 6,
                   "colspan": 6,
+                  "config": {
+                    "follow_overlay": false,
+                    "sensors": [
+                      {
+                        "color": 16729156,
+                        "enabled": true,
+                        "name": "extruder"
+                      },
+                      {
+                        "color": 8962256,
+                        "enabled": true,
+                        "name": "heater_bed"
+                      },
+                      {
+                        "color": 10731148,
+                        "enabled": true,
+                        "name": "chamber"
+                      },
+                      {
+                        "color": 15453067,
+                        "enabled": false,
+                        "name": "temperature_fan raspberry_pi"
+                      },
+                      {
+                        "color": 11833005,
+                        "enabled": false,
+                        "name": "tmc5160 stepper_x"
+                      },
+                      {
+                        "color": 13666160,
+                        "enabled": false,
+                        "name": "tmc5160 stepper_y"
+                      },
+                      {
+                        "color": 6193580,
+                        "enabled": false,
+                        "name": "temperature_sensor beacon_coil"
+                      },
+                      {
+                        "color": 12542314,
+                        "enabled": false,
+                        "name": "temperature_sensor NH36"
+                      },
+                      {
+                        "color": 16729156,
+                        "enabled": false,
+                        "name": "temperature_sensor Turtle_1"
+                      }
+                    ]
+                  },
                   "enabled": true,
                   "id": "temp_graph",
                   "row": 4,
