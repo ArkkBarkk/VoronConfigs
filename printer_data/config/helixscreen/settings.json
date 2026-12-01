@@ -463,6 +463,7 @@
                   "col": 10,
                   "colspan": 2,
                   "config": {
+                    "icon": "fire",
                     "macro": "TURN_OFF_HEATERS"
                   },
                   "enabled": true,
