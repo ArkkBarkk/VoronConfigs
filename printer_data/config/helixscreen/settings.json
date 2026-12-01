@@ -335,7 +335,7 @@
                   "col": 0,
                   "colspan": 8,
                   "config": {
-                    "layout_style": "library",
+                    "layout_style": "detailed",
                     "show_job_queue": false,
                     "show_print_files": true,
                     "show_recent_prints": false,
