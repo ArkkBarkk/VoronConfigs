@@ -463,8 +463,10 @@
                   "col": 10,
                   "colspan": 2,
                   "config": {
+                    "color": 8069026,
                     "icon": "fire",
-                    "macro": "TURN_OFF_HEATERS"
+                    "macro": "TURN_OFF_HEATERS",
+                    "require_confirmation": false
                   },
                   "enabled": true,
                   "id": "favorite_macro:2",
