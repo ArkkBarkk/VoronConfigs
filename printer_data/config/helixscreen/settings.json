@@ -234,7 +234,9 @@
           ],
           "timestamp": "2026-12-01T00:39:43Z"
         },
-        "optional": []
+        "optional": [
+          "fan_generic BedFans"
+        ]
       },
       "heaters": {
         "bed": "heater_bed",
