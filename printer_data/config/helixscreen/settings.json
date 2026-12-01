@@ -53,6 +53,9 @@
   },
   "printers": {
     "default": {
+      "ams": {
+        "always_show_bypass_spool": true
+      },
       "bed_occupancy": {
         "last_occupied": "{\"filename\":\"Monolith Parts - ABS - 4h1m.gcode\",\"job_id\":\"0002FD\",\"object_height\":28.6,\"start_time\":1796008489.2623994}"
       },
