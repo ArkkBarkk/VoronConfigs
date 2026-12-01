@@ -372,14 +372,6 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 10,
-                  "colspan": 2,
-                  "enabled": true,
-                  "id": "temp_stack",
-                  "row": 0,
-                  "rowspan": 2
-                },
-                {
                   "col": -1,
                   "colspan": 2,
                   "enabled": false,
