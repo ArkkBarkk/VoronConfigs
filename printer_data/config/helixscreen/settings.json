@@ -309,7 +309,7 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 4,
+                  "col": 0,
                   "colspan": 2,
                   "enabled": true,
                   "id": "temperature",
@@ -439,7 +439,7 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 6,
+                  "col": 2,
                   "colspan": 2,
                   "enabled": true,
                   "id": "bed_temperature",
