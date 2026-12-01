@@ -400,7 +400,7 @@
                   "colspan": 2,
                   "config": {
                     "color": 4149685,
-                    "macro": ""
+                    "macro": "CHAMBER"
                   },
                   "enabled": true,
                   "id": "favorite_macro:1",
