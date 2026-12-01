@@ -50,7 +50,8 @@
   "language": "en",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
-    "jog_mode": 2
+    "jog_mode": 2,
+    "jog_step": 50.0
   },
   "printers": {
     "default": {
