@@ -338,7 +338,7 @@
                     "layout_style": "library",
                     "show_job_queue": false,
                     "show_print_files": true,
-                    "show_recent_prints": true,
+                    "show_recent_prints": false,
                     "show_reprint_last": false,
                     "show_title": false
                   },
