@@ -132,8 +132,8 @@
         "optional": []
       },
       "heaters": {
-        "bed": "heater_bed",
-        "hotend": "extruder"
+        "bed": "",
+        "hotend": ""
       },
       "leds": {
         "selected": [],
@@ -177,8 +177,8 @@
       },
       "printer_name": "Rathalos",
       "temp_sensors": {
-        "bed": "heater_bed",
-        "hotend": "extruder"
+        "bed": "None",
+        "hotend": "None"
       },
       "type": "Voron 2.4"
     },
