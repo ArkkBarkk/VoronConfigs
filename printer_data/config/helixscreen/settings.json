@@ -524,25 +524,6 @@
                   "rowspan": 2
                 }
               ]
-            },
-            {
-              "id": "page_1",
-              "widgets": [
-                {
-                  "col": 0,
-                  "colspan": 2,
-                  "config": {
-                    "color": 15022389,
-                    "icon": "home",
-                    "macro": "MOVE_TO_MIDDLE",
-                    "require_confirmation": false
-                  },
-                  "enabled": true,
-                  "id": "favorite_macro:3",
-                  "row": 0,
-                  "rowspan": 2
-                }
-              ]
             }
           ]
         }
