@@ -545,6 +545,9 @@
                 {
                   "col": 2,
                   "colspan": 2,
+                  "config": {
+                    "macro": "SET_HEATER_TEMPERATURE"
+                  },
                   "enabled": true,
                   "id": "favorite_macro:4",
                   "row": 0,
