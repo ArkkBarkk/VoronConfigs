@@ -546,7 +546,8 @@
                   "col": 2,
                   "colspan": 2,
                   "config": {
-                    "macro": "SET_HEATER_TEMPERATURE"
+                    "icon": "home",
+                    "macro": "G32"
                   },
                   "enabled": true,
                   "id": "favorite_macro:4",
