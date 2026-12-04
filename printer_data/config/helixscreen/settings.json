@@ -546,8 +546,10 @@
                   "col": 2,
                   "colspan": 2,
                   "config": {
+                    "color": 4149685,
                     "icon": "home",
-                    "macro": "G32"
+                    "macro": "G32",
+                    "require_confirmation": false
                   },
                   "enabled": true,
                   "id": "favorite_macro:4",
