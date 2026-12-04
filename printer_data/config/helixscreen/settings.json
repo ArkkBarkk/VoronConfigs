@@ -541,6 +541,14 @@
                   "id": "favorite_macro:3",
                   "row": 0,
                   "rowspan": 2
+                },
+                {
+                  "col": 2,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "favorite_macro:4",
+                  "row": 0,
+                  "rowspan": 2
                 }
               ]
             }
