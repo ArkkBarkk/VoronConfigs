@@ -538,7 +538,16 @@
             },
             {
               "id": "page_2",
-              "widgets": []
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "favorite_macro:3",
+                  "row": 0,
+                  "rowspan": 2
+                }
+              ]
             }
           ]
         }
