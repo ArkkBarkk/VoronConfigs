@@ -145,6 +145,18 @@
         "timestamp": 1796488055,
         "total": 136,
         "window": 1
+      },
+      {
+        "heating": 23,
+        "phases": {
+          "BED_MESH": 41,
+          "QGL": 13
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1796502196,
+        "total": 140,
+        "window": 1
       }
     ]
   },
@@ -619,7 +631,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.25009679794311523
+        "heat_rate": 0.2799810767173767
       },
       "heater_bed": {
         "heat_rate": 2.8383305072784424
