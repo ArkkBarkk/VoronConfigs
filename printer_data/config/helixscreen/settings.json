@@ -11,6 +11,18 @@
       }
     }
   },
+  "color_recents": {
+    "filament": [
+      "#7F7F7F",
+      "#1A1A1A",
+      "#FFFFFF",
+      "#E53935",
+      "#FF9800",
+      "#FFEB3B",
+      "#43A047",
+      "#1E88E5"
+    ]
+  },
   "completion_alert": 2,
   "config_version": 36,
   "dark_mode": true,
