@@ -14,7 +14,7 @@
             "tool_loaded": false,
             "loaded_to_hub": true,
             "material": "PLA",
-            "density": 1.24,
+            "density": 1.2400000095367432,
             "diameter": 1.75,
             "empty_spool_weight": 190,
             "need_purge": false,
@@ -27,7 +27,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "Tool Loading",
+            "status": "Loaded",
             "dist_hub": 157.02,
             "td1_data": {},
             "endstops": "load,hub,tool_start,buffer_advance,buffer_trailing,lane1_prep,lane1_load"
