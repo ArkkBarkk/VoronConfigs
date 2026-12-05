@@ -121,6 +121,18 @@
         "timestamp": 1796439678,
         "total": 175,
         "window": 1
+      },
+      {
+        "heating": 34,
+        "phases": {
+          "BED_MESH": 48,
+          "QGL": 14
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1796488055,
+        "total": 136,
+        "window": 1
       }
     ]
   },
@@ -130,8 +142,8 @@
         "always_show_bypass_spool": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"G2ZXL Click Fix Plate 1 - ABS - 1h56m.gcode\",\"job_id\":\"000302\",\"object_height\":8.8,\"start_time\":1796439503.7121158}",
-        "outlines": "{\"filename\":\"G2ZXL Click Fix Plate 1 - ABS - 1h56m.gcode\",\"objects\":[[[176.5,180.9],[179.2,177.9],[215.4,175.3],[218.4,178.0],[220.9,214.2],[218.3,217.2],[182.1,219.8],[179.0,217.1],[176.5,180.9]],[[176.5,135.8],[179.2,132.8],[215.4,130.2],[218.4,132.9],[220.9,169.1],[218.3,172.1],[182.1,174.7],[179.0,172.0],[176.5,135.8]],[[129.1,214.2],[131.6,178.0],[134.6,175.3],[170.8,177.9],[173.5,180.9],[171.0,217.1],[167.9,219.8],[131.7,217.2],[129.1,214.2]],[[129.1,169.1],[131.6,132.9],[134.6,130.2],[170.9,132.8],[173.5,135.8],[171.0,172.0],[167.9,174.7],[131.7,172.1],[129.1,169.1]]]}"
+        "last_occupied": "{\"filename\":\"G2ZXL Click Fix Plate 2 - ABS - 1h45m.gcode\",\"job_id\":\"000303\",\"object_height\":11.8,\"start_time\":1796487919.0075986}",
+        "outlines": "{\"filename\":\"G2ZXL Click Fix Plate 2 - ABS - 1h45m.gcode\",\"objects\":[[[175.3,214.3],[177.9,177.9],[180.8,175.3],[217.2,177.9],[219.8,180.8],[217.2,217.2],[214.3,219.8],[177.9,217.2],[175.3,214.3]],[[130.2,214.3],[132.8,177.9],[135.7,175.3],[172.1,177.9],[174.7,180.8],[172.1,217.2],[169.2,219.8],[132.8,217.2],[130.2,214.3]],[[175.3,169.2],[177.9,132.8],[180.8,130.2],[217.2,132.8],[219.8,135.7],[217.2,172.1],[214.3,174.7],[177.9,172.1],[175.3,169.2]],[[130.2,169.2],[132.8,132.8],[135.7,130.2],[172.1,132.8],[174.7,135.7],[172.1,172.1],[169.2,174.7],[132.8,172.1],[130.2,169.2]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -304,7 +316,7 @@
             "temperature_sensor Chamber_Gantry",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-05T16:24:52Z"
+          "timestamp": "2026-12-05T17:15:42Z"
         },
         "optional": [
           "fan_generic BedFans",
@@ -332,20 +344,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 4.2636111111116834
+            "used_h": 5.99277777777862
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 4.2636111111116834
+            "used_h": 5.99277777777862
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 4.2636111111116834
+            "used_h": 5.99277777777862
           }
         },
-        "total_h": 4.2636111111116834
+        "total_h": 5.99277777777862
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
@@ -595,7 +607,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2428668886423111
+        "heat_rate": 0.25009679794311523
       },
       "heater_bed": {
         "heat_rate": 2.8383305072784424
@@ -606,6 +618,7 @@
     "completed": true,
     "last_seen_version": 2
   },
-  "wifi_expected": false,
+  "wifi_enabled": true,
+  "wifi_expected": true,
   "wizard_completed": true
 }
