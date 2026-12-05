@@ -188,7 +188,7 @@
         "always_show_bypass_spool": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7 - PLA - 38m27s.gcode\",\"job_id\":\"000306\",\"object_height\":30.0,\"start_time\":1796504973.4072838}",
+        "last_occupied": "{\"filename\":\"Zelda/Master Sword/Blade - PLA - 13h28m.gcode\",\"job_id\":\"000307\",\"object_height\":175.0,\"start_time\":1796508040.1066308}",
         "outlines": "{\"filename\":\"Voron_Design_Cube_v7 - PLA - 38m27s.gcode\",\"objects\":[[[160.0,160.0],[190.0,160.0],[190.0,190.0],[160.0,190.0],[160.0,160.0]]]}"
       },
       "default_macros": {
@@ -362,7 +362,7 @@
             "temperature_sensor Chamber_Gantry",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-05T20:10:41Z"
+          "timestamp": "2026-12-05T22:02:17Z"
         },
         "optional": [
           "fan_generic BedFans",
