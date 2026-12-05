@@ -525,14 +525,9 @@
                   "id": "favorite_macro:2",
                   "row": 2,
                   "rowspan": 2
-                }
-              ]
-            },
-            {
-              "id": "page_2",
-              "widgets": [
+                },
                 {
-                  "col": 0,
+                  "col": 10,
                   "colspan": 2,
                   "config": {
                     "color": 4149685,
