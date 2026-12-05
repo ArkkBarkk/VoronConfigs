@@ -543,8 +543,10 @@
                   "col": 0,
                   "colspan": 2,
                   "config": {
+                    "color": 4149685,
                     "icon": "home",
-                    "macro": "MOVE_TO_MIDDLE"
+                    "macro": "MOVE_TO_MIDDLE",
+                    "require_confirmation": false
                   },
                   "enabled": true,
                   "id": "favorite_macro:3",
