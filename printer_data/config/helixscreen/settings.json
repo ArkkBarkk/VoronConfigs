@@ -542,6 +542,9 @@
                 {
                   "col": 0,
                   "colspan": 2,
+                  "config": {
+                    "macro": "MOVE_TO_MIDDLE"
+                  },
                   "enabled": true,
                   "id": "favorite_macro:3",
                   "row": 0,
