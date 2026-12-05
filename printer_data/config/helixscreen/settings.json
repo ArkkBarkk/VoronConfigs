@@ -543,6 +543,7 @@
                   "col": 0,
                   "colspan": 2,
                   "config": {
+                    "icon": "home",
                     "macro": "MOVE_TO_MIDDLE"
                   },
                   "enabled": true,
