@@ -179,6 +179,17 @@
         "timestamp": 1796505158,
         "total": 184,
         "window": 1
+      },
+      {
+        "heating": 18,
+        "phases": {
+          "BED_MESH": 57,
+          "QGL": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796511068,
+        "total": 139,
+        "window": 1
       }
     ]
   },
@@ -188,7 +199,7 @@
         "always_show_bypass_spool": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Zelda/Master Sword/Blade - PLA - 13h28m.gcode\",\"job_id\":\"000307\",\"object_height\":175.0,\"start_time\":1796508040.1066308}",
+        "last_occupied": "{\"filename\":\"Zelda/Master Sword/Blade - PLA - 13h28m.gcode\",\"job_id\":\"000308\",\"object_height\":175.0,\"start_time\":1796510928.7672179}",
         "outlines": "{\"filename\":\"Voron_Design_Cube_v7 - PLA - 38m27s.gcode\",\"objects\":[[[160.0,160.0],[190.0,160.0],[190.0,190.0],[160.0,190.0],[160.0,160.0]]]}"
       },
       "default_macros": {
@@ -362,7 +373,7 @@
             "temperature_sensor Chamber_Gantry",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-05T22:42:36Z"
+          "timestamp": "2026-12-06T00:14:10Z"
         },
         "optional": [
           "fan_generic BedFans",
@@ -390,20 +401,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 7.081944444445457
+            "used_h": 8.34472222222233
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 7.081944444445457
+            "used_h": 8.34472222222233
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 7.081944444445457
+            "used_h": 8.34472222222233
           }
         },
-        "total_h": 7.081944444445457
+        "total_h": 8.34472222222233
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
@@ -653,7 +664,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2257479876279831
+        "heat_rate": 0.2767527401447296
       },
       "heater_bed": {
         "heat_rate": 2.7365787029266357
