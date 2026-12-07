@@ -644,14 +644,6 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
-                  "colspan": 2,
-                  "enabled": true,
-                  "id": "bypass",
-                  "row": 4,
-                  "rowspan": 2
-                },
-                {
                   "col": 8,
                   "colspan": 4,
                   "enabled": true,
