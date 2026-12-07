@@ -450,7 +450,7 @@
           },
           "grid": "12x8",
           "main_page_index": 0,
-          "next_page_id": 3,
+          "next_page_id": 4,
           "pages": [
             {
               "id": "main",
@@ -594,14 +594,6 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 4,
-                  "colspan": 4,
-                  "enabled": true,
-                  "id": "gcode_console",
-                  "row": 0,
-                  "rowspan": 2
-                },
-                {
                   "col": 2,
                   "colspan": 2,
                   "enabled": true,
@@ -649,6 +641,19 @@
                   "enabled": true,
                   "id": "favorite_macro:3",
                   "row": 0,
+                  "rowspan": 2
+                }
+              ]
+            },
+            {
+              "id": "page_3",
+              "widgets": [
+                {
+                  "col": 1,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "gcode_console",
+                  "row": 2,
                   "rowspan": 2
                 }
               ]
