@@ -558,7 +558,7 @@
                   },
                   "enabled": true,
                   "id": "temp_graph",
-                  "row": 4,
+                  "row": 0,
                   "rowspan": 4
                 },
                 {
@@ -630,7 +630,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 5,
+                  "col": 4,
                   "colspan": 2,
                   "config": {
                     "color": 4149685,
