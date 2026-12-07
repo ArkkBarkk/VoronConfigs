@@ -642,18 +642,13 @@
                   "id": "favorite_macro:3",
                   "row": 2,
                   "rowspan": 2
-                }
-              ]
-            },
-            {
-              "id": "page_3",
-              "widgets": [
+                },
                 {
-                  "col": 1,
+                  "col": 8,
                   "colspan": 4,
                   "enabled": true,
                   "id": "gcode_console",
-                  "row": 2,
+                  "row": 4,
                   "rowspan": 2
                 }
               ]
