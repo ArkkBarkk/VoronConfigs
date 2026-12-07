@@ -562,11 +562,11 @@
                   "rowspan": 4
                 },
                 {
-                  "col": -1,
-                  "colspan": 8,
-                  "enabled": false,
+                  "col": 5,
+                  "colspan": 2,
+                  "enabled": true,
                   "id": "ams",
-                  "row": -1,
+                  "row": 4,
                   "rowspan": 2
                 },
                 {
