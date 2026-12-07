@@ -489,7 +489,7 @@
                 },
                 {
                   "col": 0,
-                  "colspan": 6,
+                  "colspan": 5,
                   "config": {
                     "layout_style": "detailed",
                     "show_job_queue": false,
