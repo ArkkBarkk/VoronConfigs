@@ -653,7 +653,7 @@
                   "col": 4,
                   "colspan": 2,
                   "config": {
-                    "icon": "thermometer_lines",
+                    "icon": "home_thermometer",
                     "sensors": [
                       "temperature_sensor Chamber_Gantry"
                     ]
