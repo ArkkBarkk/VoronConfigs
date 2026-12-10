@@ -648,6 +648,19 @@
                   "id": "gcode_console",
                   "row": 4,
                   "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "config": {
+                    "sensors": [
+                      "temperature_sensor Chamber_Gantry"
+                    ]
+                  },
+                  "enabled": true,
+                  "id": "thermistor:1",
+                  "row": 0,
+                  "rowspan": 2
                 }
               ]
             }
