@@ -653,6 +653,7 @@
                   "col": 4,
                   "colspan": 2,
                   "config": {
+                    "icon": "thermometer_lines",
                     "sensors": [
                       "temperature_sensor Chamber_Gantry"
                     ]
