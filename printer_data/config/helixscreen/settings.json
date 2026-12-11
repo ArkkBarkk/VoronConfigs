@@ -85,6 +85,12 @@
     "jog_mode": 2,
     "jog_step": 50.0
   },
+  "plugin_self_heal": {
+    "relinked_for": "",
+    "restarted_for_bundled": "1.4.4",
+    "restarted_for_reported": "1.4.3",
+    "restarted_moonraker": "4fde7a47-4178-48c3-95e6-1effb164eff8/1999689@51462818"
+  },
   "print_start_history": {
     "entries": [
       {
