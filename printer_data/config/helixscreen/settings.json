@@ -578,14 +578,6 @@
                 },
                 {
                   "col": -1,
-                  "colspan": 2,
-                  "enabled": false,
-                  "id": "filament",
-                  "row": -1,
-                  "rowspan": 2
-                },
-                {
-                  "col": -1,
                   "colspan": 4,
                   "enabled": false,
                   "id": "tips",
@@ -668,7 +660,16 @@
             },
             {
               "id": "page_4",
-              "widgets": []
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "filament",
+                  "row": 0,
+                  "rowspan": 2
+                }
+              ]
             }
           ]
         }
