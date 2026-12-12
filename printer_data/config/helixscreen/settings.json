@@ -94,17 +94,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 29,
-        "phases": {
-          "BED_MESH": 71,
-          "QGL": 13
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796606429,
-        "total": 170,
-        "window": 1
-      },
-      {
         "heating": 17,
         "phases": {
           "BED_MESH": 52,
@@ -207,6 +196,17 @@
         "timestamp": 1797042029,
         "total": 155,
         "window": 1
+      },
+      {
+        "heating": 31,
+        "phases": {
+          "BED_MESH": 65,
+          "QGL": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797049316,
+        "total": 171,
+        "window": 1
       }
     ]
   },
@@ -216,8 +216,8 @@
         "always_show_bypass_spool": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"z-chain-horizontal-igus - ABS - 1h15m.gcode\",\"job_id\":\"000316\",\"object_height\":20.0,\"start_time\":1797041873.7917516}",
-        "outlines": "{\"filename\":\"z-chain-horizontal-igus - ABS - 1h15m.gcode\",\"objects\":[[[191.3,189.8],[196.3,186.9],[201.3,189.8],[201.3,195.5],[196.3,198.4],[191.3,195.5],[191.3,189.8]],[[157.3,189.6],[162.3,186.8],[167.3,189.6],[167.3,195.4],[162.3,198.3],[157.3,195.4],[157.3,189.6]],[[174.2,219.1],[179.2,216.3],[184.2,219.1],[184.2,224.9],[179.2,227.8],[174.2,224.9],[174.2,219.1]],[[130.6,165.8],[135.6,162.9],[140.6,165.8],[140.6,171.6],[135.6,174.4],[130.6,171.6],[130.6,165.8]],[[183.7,110.2],[188.7,107.3],[193.7,110.2],[193.7,116.0],[188.7,118.9],[183.7,116.0],[183.7,110.2]],[[149.7,111.1],[154.7,108.2],[159.7,111.1],[159.7,116.8],[154.7,119.7],[149.7,116.8],[149.7,111.1]],[[164.4,142.9],[219.4,142.9],[219.4,145.9],[199.4,162.9],[167.1,162.9],[166.3,162.7],[165.4,162.2],[164.8,161.4],[164.4,160.4],[164.4,142.9]]]}"
+        "last_occupied": "{\"filename\":\"drawer_bottom_1x_r1s - ABS - 4h43m.gcode\",\"job_id\":\"000317\",\"object_height\":28.8,\"start_time\":1797049144.4813652}",
+        "outlines": "{\"filename\":\"drawer_bottom_1x_r1s - ABS - 4h43m.gcode\",\"objects\":[[[109.6,280.6],[109.6,69.4],[110.0,69.0],[240.0,69.0],[240.4,69.4],[240.4,280.6],[240.0,281.0],[110.0,281.0],[109.6,280.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -418,20 +418,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 46.95611111100047
+            "used_h": 51.66916666651155
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 46.95611111100047
+            "used_h": 51.66916666651155
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 46.95611111100047
+            "used_h": 51.66916666651155
           }
         },
-        "total_h": 46.95611111100047
+        "total_h": 51.66916666651155
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
@@ -700,7 +700,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.22622570395469666
+        "heat_rate": 0.24758264422416687
       },
       "heater_bed": {
         "heat_rate": 4.259748935699463
