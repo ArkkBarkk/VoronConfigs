@@ -669,7 +669,7 @@
                   "col": 6,
                   "colspan": 2,
                   "config": {
-                    "source": "toolhead"
+                    "source": "auto"
                   },
                   "enabled": true,
                   "id": "filament",
