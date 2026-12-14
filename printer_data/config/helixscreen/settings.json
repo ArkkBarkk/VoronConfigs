@@ -512,7 +512,7 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 6,
+                  "col": -1,
                   "colspan": 6,
                   "config": {
                     "follow_overlay": false,
@@ -564,9 +564,9 @@
                       }
                     ]
                   },
-                  "enabled": true,
+                  "enabled": false,
                   "id": "temp_graph",
-                  "row": 0,
+                  "row": -1,
                   "rowspan": 4
                 },
                 {
@@ -664,6 +664,17 @@
                   "id": "thermistor:1",
                   "row": 0,
                   "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "config": {
+                    "source": "toolhead"
+                  },
+                  "enabled": false,
+                  "id": "filament",
+                  "row": -1,
+                  "rowspan": 2
                 }
               ]
             },
@@ -675,6 +686,14 @@
                   "colspan": 2,
                   "enabled": true,
                   "id": "filament",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 2,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "clock",
                   "row": 0,
                   "rowspan": 2
                 }
