@@ -3,6 +3,7 @@
   "appearance": {
     "show_widget_labels": true
   },
+  "boot_connect_hold": false,
   "brightness": 80,
   "calibration": {
     "pid_history": {
@@ -390,7 +391,7 @@
             "temperature_sensor Chamber_Gantry",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-14T02:21:37Z"
+          "timestamp": "2026-12-14T02:28:49Z"
         },
         "optional": [
           "fan_generic BedFans",
