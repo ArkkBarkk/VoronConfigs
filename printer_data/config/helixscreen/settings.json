@@ -675,14 +675,9 @@
                   "id": "filament",
                   "row": 0,
                   "rowspan": 2
-                }
-              ]
-            },
-            {
-              "id": "page_4",
-              "widgets": [
+                },
                 {
-                  "col": 2,
+                  "col": 8,
                   "colspan": 4,
                   "enabled": true,
                   "id": "clock",
