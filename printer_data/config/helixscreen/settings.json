@@ -221,7 +221,7 @@
         "outlines": "{\"filename\":\"drawer_bottom_1x_r1s - ABS - 4h43m.gcode\",\"objects\":[[[109.6,280.6],[109.6,69.4],[110.0,69.0],[240.0,69.0],[240.4,69.4],[240.4,280.6],[240.0,281.0],[110.0,281.0],[109.6,280.6]]]}"
       },
       "capability_overrides": {
-        "led": "disable"
+        "led": "enable"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
