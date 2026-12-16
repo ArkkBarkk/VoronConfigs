@@ -220,6 +220,9 @@
         "last_occupied": "{\"filename\":\"drawer_bottom_1x_r1s - ABS - 4h43m.gcode\",\"job_id\":\"000319\",\"object_height\":28.8,\"start_time\":1797111960.1290343}",
         "outlines": "{\"filename\":\"drawer_bottom_1x_r1s - ABS - 4h43m.gcode\",\"objects\":[[[109.6,280.6],[109.6,69.4],[110.0,69.0],[240.0,69.0],[240.4,69.4],[240.4,280.6],[240.0,281.0],[110.0,281.0],[109.6,280.6]]]}"
       },
+      "capability_overrides": {
+        "led": "disable"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
