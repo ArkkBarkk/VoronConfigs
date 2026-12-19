@@ -669,7 +669,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
+                  "col": 8,
                   "colspan": 2,
                   "config": {
                     "source": "auto"
@@ -706,6 +706,19 @@
                   "enabled": true,
                   "id": "thermistor:2",
                   "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "config": {
+                    "sensors": [
+                      "temperature_sensor Chamber_Gantry"
+                    ]
+                  },
+                  "enabled": true,
+                  "id": "thermistor:3",
+                  "row": 2,
                   "rowspan": 2
                 }
               ]
