@@ -669,14 +669,14 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
+                  "col": 10,
                   "colspan": 2,
                   "config": {
                     "source": "auto"
                   },
                   "enabled": true,
                   "id": "filament",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
@@ -688,7 +688,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
+                  "col": 8,
                   "colspan": 2,
                   "enabled": true,
                   "id": "macros",
