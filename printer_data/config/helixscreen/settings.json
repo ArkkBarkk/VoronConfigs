@@ -700,7 +700,7 @@
                   "colspan": 2,
                   "config": {
                     "sensors": [
-                      "temperature_sensor Chamber_Gantry"
+                      "temperature_sensor beacon_coil"
                     ]
                   },
                   "enabled": true,
