@@ -688,7 +688,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": 10,
                   "colspan": 2,
                   "enabled": true,
                   "id": "macros",
