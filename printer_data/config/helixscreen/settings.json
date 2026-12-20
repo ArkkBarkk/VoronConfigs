@@ -394,7 +394,7 @@
             "temperature_sensor Chamber_Gantry",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-19T22:20:15Z"
+          "timestamp": "2026-12-20T15:34:27Z"
         },
         "optional": [
           "fan_generic BedFans",
