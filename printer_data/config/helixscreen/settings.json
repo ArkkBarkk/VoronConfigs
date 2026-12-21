@@ -85,7 +85,7 @@
   "log_path": "/tmp/helixscreen.log",
   "motion": {
     "jog_mode": 2,
-    "jog_step": 1.0
+    "jog_step": 50.0
   },
   "plugin_self_heal": {
     "relinked_for": "",
