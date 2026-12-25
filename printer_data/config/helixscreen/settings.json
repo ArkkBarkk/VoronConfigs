@@ -89,9 +89,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "",
-    "restarted_for_reported": "",
-    "restarted_moonraker": ""
+    "restarted_for_bundled": "1.4.6",
+    "restarted_for_reported": "1.4.5",
+    "restarted_moonraker": "b0258085-372f-4db1-be89-ada389816a4d/729954@28807503"
   },
   "print_start_history": {
     "entries": [
@@ -396,7 +396,7 @@
             "temperature_sensor Chamber_Gantry",
             "temperature_sensor Turtle_1"
           ],
-          "timestamp": "2026-12-25T05:48:47Z"
+          "timestamp": "2026-12-25T05:49:07Z"
         },
         "optional": [
           "fan_generic BedFans",
