@@ -34,8 +34,8 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 18798.12109375,
-      "version": "1.1.5 (7304fe2)"
+      "rate": 43355.91796875,
+      "version": "1.1.7 (439c3c5)"
     },
     "gcode_preview_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
@@ -95,18 +95,6 @@
   },
   "print_start_history": {
     "entries": [
-      {
-        "heating": 31,
-        "phases": {
-          "BED_MESH": 73,
-          "QGL": 13
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1797806251,
-        "total": 155,
-        "window": 1
-      },
       {
         "heating": 31,
         "phases": {
@@ -210,6 +198,17 @@
         "timestamp": 1798155101,
         "total": 120,
         "window": 1
+      },
+      {
+        "heating": 32,
+        "phases": {
+          "BED_MESH": 79,
+          "QGL": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798679758,
+        "total": 171,
+        "window": 1
       }
     ]
   },
@@ -219,8 +218,8 @@
         "always_show_bypass_spool": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"led_diffuser - ABS - 13m40s.gcode\",\"job_id\":\"000328\",\"object_height\":6.4,\"start_time\":1798154981.7210956}",
-        "outlines": "{\"filename\":\"led_diffuser - ABS - 13m40s.gcode\",\"objects\":[[[142.1,155.7],[207.9,155.7],[207.9,194.3],[142.1,194.3],[142.1,155.7]]]}"
+        "last_occupied": "{\"filename\":\"Diffuser XXL - ABS - 58m41s.gcode\",\"job_id\":\"000329\",\"object_height\":4.4,\"start_time\":1798679586.1840985}",
+        "outlines": "{\"filename\":\"Diffuser XXL - ABS - 58m41s.gcode\",\"objects\":[[[39.6,303.1],[39.7,302.4],[40.1,301.9],[278.0,18.3],[278.6,17.9],[279.3,17.7],[279.9,17.8],[280.6,18.1],[292.3,27.9],[292.7,28.5],[292.9,29.3],[292.8,30.0],[292.4,30.6],[54.5,314.2],[53.9,314.6],[53.2,314.8],[52.6,314.7],[51.9,314.4],[40.2,304.6],[39.7,303.8],[39.6,303.1]],[[57.1,320.6],[57.2,319.9],[57.6,319.4],[295.5,35.8],[296.1,35.4],[296.8,35.2],[297.4,35.3],[298.1,35.6],[309.8,45.4],[310.2,46.0],[310.4,46.8],[310.3,47.5],[309.9,48.1],[72.0,331.7],[71.4,332.1],[70.7,332.3],[70.1,332.2],[69.4,331.9],[57.7,322.1],[57.2,321.3],[57.1,320.6]]]}"
       },
       "capability_overrides": {
         "led": "enable"
@@ -424,20 +423,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 78.27611111107011
+            "used_h": 79.24972222219694
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 78.27611111107011
+            "used_h": 79.24972222219694
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 78.27611111107011
+            "used_h": 79.24972222219694
           }
         },
-        "total_h": 78.27611111107011
+        "total_h": 79.24972222219694
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
@@ -746,7 +745,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.22752057015895844
+        "heat_rate": 0.22050921618938446
       },
       "heater_bed": {
         "heat_rate": 2.520911455154419
