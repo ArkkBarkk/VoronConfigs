@@ -96,18 +96,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 30,
-        "phases": {
-          "BED_MESH": 42,
-          "HOMING": 34,
-          "QGL": 13
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798052290,
-        "total": 161,
-        "window": 1
-      },
-      {
         "heating": 34,
         "phases": {
           "BED_MESH": 47,
@@ -208,6 +196,18 @@
         "timestamp": 1798751329,
         "total": 177,
         "window": 1
+      },
+      {
+        "heating": 32,
+        "phases": {
+          "BED_MESH": 51,
+          "HOMING": 42,
+          "QGL": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798761400,
+        "total": 171,
+        "window": 1
       }
     ]
   },
@@ -217,7 +217,7 @@
         "always_show_bypass_spool": true
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"PolyDryer Air Exchanger - ABS - 1h41m.gcode\",\"job_id\":\"00032E\",\"object_height\":21.4,\"start_time\":1798761111.3852155}",
+        "last_occupied": "{\"filename\":\"PolyDryer Air Exchanger - ABS - 1h41m.gcode\",\"job_id\":\"00032F\",\"object_height\":21.4,\"start_time\":1798761228.200314}",
         "outlines": "{\"filename\":\"PolyDryer Air Exchanger - ABS - 1h41m.gcode\",\"objects\":[[[134.0,125.0],[216.0,125.0],[216.0,225.0],[134.0,225.0]]]}"
       },
       "capability_overrides": {
@@ -422,20 +422,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 91.53833333350643
+            "used_h": 93.21305555575569
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 91.53833333350643
+            "used_h": 93.21305555575569
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 91.53833333350643
+            "used_h": 93.21305555575569
           }
         },
-        "total_h": 91.53833333350643
+        "total_h": 93.21305555575569
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.1.25",
@@ -744,10 +744,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.22047878801822662
+        "heat_rate": 0.20810702443122864
       },
       "heater_bed": {
-        "heat_rate": 2.520911455154419
+        "heat_rate": 2.2305469512939453
       }
     }
   },
